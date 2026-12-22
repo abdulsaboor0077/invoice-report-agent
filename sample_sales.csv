@@ -1,0 +1,9 @@
+invoice_id,date,customer,customer_email,item,qty,unit_price
+INV-1001,2026-12-02,Ayesha Khan (sample),ayesha@example.com,Teeth Cleaning,1,40
+INV-1001,2026-12-02,Ayesha Khan (sample),ayesha@example.com,X-Ray,1,15
+INV-1002,2026-12-05,Bilal Ahmed (sample),bilal@example.com,Braces Consultation,1,25
+INV-1003,2026-12-09,Sara Malik (sample),sara@example.com,Whitening Session,1,90
+INV-1003,2026-12-09,Sara Malik (sample),sara@example.com,Take-home Kit,1,20
+INV-1004,2026-12-14,Usman Tariq (sample),usman@example.com,Root Canal,1,180
+INV-1004,2026-12-14,Usman Tariq (sample),usman@example.com,Crown,1,150
+INV-1005,2026-12-18,Fatima Noor (sample),fatima@example.com,Teeth Cleaning,2,40
